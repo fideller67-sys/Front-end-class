@@ -1,0 +1,21 @@
+   h1{color: burlywood;
+   background-color: red;
+   text-align: center;
+   }
+   .ul-heading {
+    color: black;
+   }
+   body {background-color: aquamarine;}
+   p{
+    color: orangered;
+    font-size: 26px;
+   }
+   .name{
+    background-color: black;
+    color: bisque;
+    margin: 10px;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    padding-top: 20%;
+   }
